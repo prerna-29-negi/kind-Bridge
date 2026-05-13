@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>KindBridge | Connecting Hearts</title>
+<link rel="stylesheet" href="kind.css">
+<script defer src="kind.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">KindBridge</div>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#ngoSection">NGOs</a></li>
+</ul>
+<button id="darkModeToggle"></button>
+</nav>
+
+<header class="hero">
+<h1>Together We Can Change Lives</h1>
+<p>Support Disabled People, Widow Women & Orphan Children</p>
+<button onclick="scrollToNGO()">Start Helping</button>
+</header>
+
+<section id="services" class="services">
+<h2>Our Services</h2>
+
+<div class="service-container">
+
+<div class="service-card">
+<h3>Secure Donation</h3>
+<p>Donate safely using modern payment methods.</p>
+</div>
+
+<div class="service-card">
+<h3>Schedule Visit</h3>
+<p>Visit NGOs and meet the people you help.</p>
+</div>
+
+<div class="service-card">
+<h3>Verified NGOs</h3>
+<p>All NGOs are district-wise organized.</p>
+</div>
+
+</div>
+</section>
+
+<section id="ngoSection" class="ngo-section">
+
+<h2>Find NGOs</h2>
+
+<select id="districtSelect">
+<option value="">Select District</option>
+</select>
+
+<div class="categories">
+<button onclick="selectCategory('Disabled')">Disabled</button>
+<button onclick="selectCategory('Widow')">Widow</button>
+<button onclick="selectCategory('Orphan')">Orphan</button>
+</div>
+
+<input type="text" id="ngoSearch" placeholder="Search NGOs..." onkeyup="filterNGOs()">
+
+<div id="ngoContainer" class="ngo-container"></div>
+
+</section>
+
+<footer>
+
+<h3>KindBridge © 2026</h3>
+<p>Built for Humanity</p>
+
+<h2 id="result">Loading backend...</h2>
+
+</footer>
+
+
+<!-- DONATION MODAL -->
+
+<div id="donationModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeDonation()">&times;</span>
+
+<h2>Make a Donation</h2>
+
+<label>Select Payment Method</label>
+
+<select id="donationMethod" onchange="showPaymentFields()">
+<option value="">Select</option>
+<option value="bank">Bank Transfer</option>
+<option value="upi">UPI / Google Pay</option>
+<option value="qr">QR Code</option>
+<option value="visit">Schedule Visit</option>
+</select>
+
+<div id="bankFields" class="hidden">
+
+<input type="text" placeholder="Sender Account Number" id="senderAcc">
+
+<input type="text" placeholder="Receiver Account Number" id="receiverAcc">
+
+<input type="text" placeholder="Sender Name" id="senderName">
+
+<input type="text" placeholder="Receiver Name" id="receiverName">
+
+<input type="number" placeholder="Amount ₹" id="amount">
+
+</div>
+
+<div id="upiField" class="hidden">
+
+<input type="text" placeholder="Enter UPI ID (example@upi)" id="upiId">
+
+<input type="number" placeholder="Amount ₹" id="upiAmount">
+
+</div>
+
+<div id="visitField" class="hidden">
+
+<label>Select Visit Date</label>
+
+<input type="date" id="visitDate">
+
+</div>
+
+<button onclick="confirmDonation()">Confirm</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
+
+

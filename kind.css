@@ -1,0 +1,280 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+/* BODY */
+
+body{
+background:linear-gradient(120deg,#4f46e5,#06b6d4);
+color:#ffffff;
+text-align:center;
+min-height:100vh;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 40px;
+background:#111827;
+border-bottom:3px solid #06b6d4;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#06b6d4;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+}
+
+.navbar li{
+margin-left:25px;
+}
+
+.navbar a{
+text-decoration:none;
+color:#ffffff;
+font-weight:500;
+}
+
+.navbar a:hover{
+color:#06b6d4;
+}
+
+/* HERO */
+
+.hero{
+padding:90px 20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.hero button{
+padding:14px 30px;
+border:none;
+background:#f97316;
+color:white;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+.hero button:hover{
+background:#ea580c;
+}
+
+/* SERVICES */
+
+.services{
+padding:70px 20px;
+}
+
+.services h2{
+font-size:34px;
+margin-bottom:40px;
+}
+
+.service-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.service-card{
+background:white;
+color:#111827;
+width:260px;
+padding:25px;
+border-radius:12px;
+border:2px solid #e5e7eb;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.service-card h3{
+color:#4f46e5;
+margin-bottom:10px;
+}
+
+/* NGO SECTION */
+
+.ngo-section{
+padding:70px 20px;
+}
+
+.ngo-section h2{
+font-size:34px;
+margin-bottom:25px;
+}
+
+/* SELECT */
+
+#districtSelect{
+padding:10px;
+border-radius:6px;
+border:2px solid #06b6d4;
+margin-bottom:20px;
+}
+
+/* CATEGORY BUTTONS */
+
+.categories button{
+margin:10px;
+padding:12px 20px;
+border:none;
+border-radius:8px;
+background:#06b6d4;
+color:white;
+font-weight:600;
+cursor:pointer;
+border:2px solid transparent;
+}
+
+.categories button:hover{
+background:#0891b2;
+}
+
+/* SEARCH */
+
+#ngoSearch{
+padding:12px;
+width:320px;
+border-radius:25px;
+border:2px solid #ffffff;
+margin:20px;
+text-align:center;
+}
+
+/* NGO CARDS */
+
+.ngo-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.ngo-card{
+background:#ffffff;
+color:#111827;
+width:260px;
+padding:25px;
+border-radius:12px;
+border:2px solid #e5e7eb;
+box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+.ngo-card h3{
+color:#4f46e5;
+margin-bottom:8px;
+}
+
+.ngo-card p{
+margin-bottom:10px;
+}
+
+.ngo-card button{
+padding:10px 20px;
+border:none;
+background:#f97316;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+}
+
+.ngo-card button:hover{
+background:#ea580c;
+}
+
+/* FOOTER */
+
+footer{
+margin-top:50px;
+padding:30px;
+background:#111827;
+border-top:3px solid #06b6d4;
+}
+
+/* MODAL */
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+justify-content:center;
+align-items:center;
+}
+
+.modal-content{
+background:white;
+color:#111827;
+padding:35px;
+width:380px;
+border-radius:12px;
+border:3px solid #06b6d4;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.modal-content input,
+.modal-content select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.modal-content button{
+padding:10px 20px;
+border:none;
+background:#4f46e5;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+}
+
+.modal-content button:hover{
+background:#4338ca;
+}
+
+.close{
+float:right;
+cursor:pointer;
+font-size:20px;
+font-weight:bold;
+}
+
+.hidden{
+display:none;
+}
+
+/* DARK MODE */
+
+.dark-mode{
+background:#0f172a;
+}
